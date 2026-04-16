@@ -1,4 +1,16 @@
 title: MPLS Lab
 description: MPLS Lab
+
+url: "https://mplsguide.github.io"
+
 show_downloads: false
-theme: jekyll-theme-cayman
+
+remote_theme: Appdynamics/jekyll-rtd-theme
+plugins:
+  - jekyll-remote-theme
+toc_enabled: true
+navigation_depth: 3
+collapse_navigation: false
+sticky_navigation: true
+markdown: kramdown
+highlighter: rouge
